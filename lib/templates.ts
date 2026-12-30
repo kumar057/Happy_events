@@ -1,0 +1,15 @@
+export type EventTemplate = { id: string; name: string; category: string; tag: string; title: string; subtitle: string; accent: string; background: string; };
+export const templates: EventTemplate[] = [
+ { id:"elegant-wedding", name:"The Ever After", category:"Wedding", tag:"Elegant", title:"Together is a beautiful place to be", subtitle:"Join us as we begin our forever.", accent:"#b58a58", background:"linear-gradient(135deg,#f6eee4,#fffaf4)" },
+ { id:"modern-wedding", name:"Modern Romance", category:"Wedding", tag:"Modern", title:"Two hearts. One story.", subtitle:"Celebrate our wedding day with us.", accent:"#9b6570", background:"linear-gradient(135deg,#f4e8e8,#fff8f4)" },
+ { id:"floral-wedding", name:"Garden Bloom", category:"Wedding", tag:"Floral", title:"Love is in full bloom", subtitle:"A day of love, laughter and forever.", accent:"#6f8668", background:"linear-gradient(135deg,#e8eee2,#fbf8ed)" },
+ { id:"birthday-glow", name:"Birthday Glow", category:"Birthday", tag:"Festive", title:"It's time to celebrate!", subtitle:"Good friends, great memories, one big party.", accent:"#e18b55", background:"linear-gradient(135deg,#fff0d8,#ffe4e8)" },
+ { id:"birthday-neon", name:"Neon Nights", category:"Birthday", tag:"Bold", title:"Another year. Another level.", subtitle:"Lights, music and birthday magic.", accent:"#a56cf0", background:"linear-gradient(135deg,#20183e,#39204c)" },
+ { id:"kids-party", name:"Little Wonder", category:"Birthday", tag:"Kids", title:"A little party, a lot of fun!", subtitle:"Come play, laugh and celebrate with us.", accent:"#e8a83e", background:"linear-gradient(135deg,#fff2bf,#dff4f4)" },
+ { id:"engagement", name:"The Promise", category:"Engagement", tag:"Romantic", title:"We said yes!", subtitle:"Please join us for our engagement celebration.", accent:"#bd8a9b", background:"linear-gradient(135deg,#f5e6eb,#fff9f5)" },
+ { id:"baby-shower", name:"Sweet Beginnings", category:"Baby Shower", tag:"Soft", title:"A little one is on the way", subtitle:"Help us shower the parents-to-be with love.", accent:"#7f9db4", background:"linear-gradient(135deg,#e6f0f7,#fff8ee)" },
+ { id:"housewarming", name:"New Beginnings", category:"Housewarming", tag:"Warm", title:"A new place to call home", subtitle:"We would love to celebrate with you.", accent:"#b77d50", background:"linear-gradient(135deg,#f2e8d9,#fffaf2)" },
+ { id:"graduation", name:"The Next Chapter", category:"Graduation", tag:"Classic", title:"The tassel was worth the hassle!", subtitle:"Celebrate this milestone with me.", accent:"#567a9a", background:"linear-gradient(135deg,#e5edf5,#fff9ef)" },
+ { id:"corporate", name:"The Summit", category:"Corporate", tag:"Professional", title:"Ideas into impact", subtitle:"An evening of insight, connection and possibility.", accent:"#4e7691", background:"linear-gradient(135deg,#e4edf2,#f8fafb)" },
+ { id:"festive", name:"Festive Gathering", category:"Party", tag:"Celebration", title:"Good times are better together", subtitle:"Come celebrate the season with us!", accent:"#b34e45", background:"linear-gradient(135deg,#f6e4d8,#fff4df)" }
+];
